@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="repository.mispeliculas" name="Repositorio Mis Peliculas" version="1.0.2" provider-name="Edgarhithub78">
-    <extension point="xbmc.addon.repository" name="Repositorio Mis Peliculas">
+<addon id="repository.peliskodi" name="Repositorio Pelis Kodi" version="1.0.2" provider-name="Edgarhithub78">
+    <extension point="xbmc.addon.repository" name="Repositorio Pelis Kodi">
         <dir>
-            <info compressed="false">https://raw.githubusercontent.com/Edgarhithub78/mi-repo-kodi/main/zips/addons.xml</info>
-            <checksum>https://raw.githubusercontent.com/Edgarhithub78/mi-repo-kodi/main/zips/addons.xml.md5</checksum>
-            <datadir zip="true">https://raw.githubusercontent.com/Edgarhithub78/mi-repo-kodi/main/zips/</datadir>
+            <info compressed="false">https://raw.githubusercontent.com/Edgarhithub78/pelis-kodi/main/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Edgarhithub78/pelis-kodi/main/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Edgarhithub78/pelis-kodi/main/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
@@ -15,7 +15,7 @@
     </extension>
 </addon>
 
-<addon id="plugin.video.mispeliculas" name="Mis Películas" version="1.0.0" provider-name="Edgarhithub78">
+<addon id="plugin.video.peliskodi" name="Pelis Kodi" version="1.0.0" provider-name="Edgarhithub78">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -23,8 +23,8 @@
         <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary>Addon de películas</summary>
-        <description>Catálogo de películas en Kodi.</description>
+        <summary>Addon de peliculas</summary>
+        <description>Catalogo de Pelis Kodi.</description>
         <platform>all</platform>
     </extension>
 </addon>
