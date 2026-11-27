@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="repository.mispeliculas" name="Repositorio Mis Peliculas" version="1.0.2" provider-name="Edgarhithub78">
+    <extension point="xbmc.addon.repository" name="Repositorio Mis Peliculas">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/Edgarhithub78/mi-repo-kodi/main/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/Edgarhithub78/mi-repo-kodi/main/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/Edgarhithub78/mi-repo-kodi/main/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>Repositorio de peliculas</summary>
+        <description>Repositorio oficial.</description>
+        <platform>all</platform>
+    </extension>
+</addon>
