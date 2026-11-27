@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="repository.peliskodi" name="Repositorio Pelis Kodi" version="1.0.3" provider-name="Edgarhithub78">
+<addon id="repository.peliskodi" name="Repositorio Pelis Kodi" version="1.0.4" provider-name="Edgarhithub78">
     <extension point="xbmc.addon.repository" name="Repositorio Pelis Kodi">
         <dir>
             <info compressed="false">https://raw.githubusercontent.com/Edgarhithub78/pelis-kodi/main/zips/addons.xml</info>
@@ -12,13 +12,10 @@
         <summary>Repositorio de peliculas</summary>
         <description>Repositorio oficial.</description>
         <platform>all</platform>
-	<assets>
-            <icon>icon.png</icon>
-        </assets>
     </extension>
 </addon>
 
-<addon id="plugin.video.peliskodi" name="Pelis Kodi" version="1.0.2" provider-name="Edgarhithub78">
+<addon id="plugin.video.peliskodi" name="Pelis Kodi" version="1.0.3" provider-name="Edgarhithub78">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
